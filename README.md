@@ -130,6 +130,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 ### Multiplatform
 
 - [agentfs](https://github.com/tursodatabase/agentfs) - Agent-oriented filesystem layer, useful as a constrained I/O substrate rather than a complete sandbox.
+- [CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud) - Open-source multi-tenant sandbox for WebAssembly components, built on Wasmtime, where each component reaches only the host interfaces it is granted.
 
 ### Linux
 
