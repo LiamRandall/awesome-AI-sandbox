@@ -94,6 +94,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [ClaudeBox](https://github.com/RchGrav/claudebox) - Docker-based Claude Code environment with persistent state and allowlists.
 - [codex-lockbox](https://github.com/paulux84/codex-lockbox) - Docker sandbox focused on running Codex CLI behind firewall rules.
 - [conch](https://github.com/sd2k/conch) - Wasm/bash-style sandbox approach for agent command execution.
+- [Cosmonic Desktop](https://cosmonic.com/desktop/) - Closed-source desktop app, built with wasmCloud, that runs agents (Codex, Goose, Pi) and MCP servers as WebAssembly components. Files and network are denied until granted, and the app brokers model credentials so agents never hold the key.
 - [EdgeBox](https://github.com/bigppwong/edgebox) - Local GUI sandbox that exposes a desktop to the agent.
 - [Kilntainers](https://github.com/Kiln-AI/Kilntainers) - MCP-oriented sandbox runtime backed by Docker, Podman, microVMs, or Wasm.
 - [packnplay](https://github.com/obra/packnplay) - Docker-backed command sandbox with worktree and dev-container management.
